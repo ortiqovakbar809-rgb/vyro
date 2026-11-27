@@ -1,0 +1,5 @@
+{
+  "name":"vyro-messenger","version":"3.0.0","description":"VYRO realtime messenger MVP",
+  "main":"server.js","scripts":{"start":"node server.js"},
+  "dependencies":{"express":"^4.21.2","socket.io":"^4.8.1","multer":"^2.0.2"}
+}
